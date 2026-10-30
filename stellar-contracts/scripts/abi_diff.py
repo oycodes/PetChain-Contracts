@@ -17,6 +17,8 @@ import re
 from collections import defaultdict
 
 
+import utils.transport
+import utils.session
 def parse_snapshot(path):
     """Parse an ABI snapshot file into categories.
 
